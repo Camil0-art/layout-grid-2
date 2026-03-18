@@ -24,13 +24,13 @@ body {
 
 header {
     grid-area: header; 
-    background: #3cff00;
+    background: rgba(8, 127, 206, 0.478);
     color: rgb(255, 255, 255);
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 20px;
-    box-shadow:0 4px 10px rgb(30, 255, 0);
+    box-shadow:0 4px 10px rgb(26, 78, 99);
 }
 
 header>div>a {
@@ -41,15 +41,15 @@ header>div>a {
 }
 
 header>div>a:hover {
-    color: #3cff00;
-    background: rgb(0, 0, 0);
+    color: #020800;
+    background: rgb(230, 204, 133);
     transform: scaleY(1.05);
 
 }
 
 nav {
     grid-area: nav;
-    background: #3cff00;
+    background: #5282a0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -59,8 +59,8 @@ nav {
 }
 
 nav a:hover {
-    color: #3cff00;
-    background: rgb(0, 0, 0);
+    color: #6287b0;
+    background: rgb(56, 54, 54);
     transform: scaleY(1.05);
 }
 
